@@ -3,8 +3,6 @@
 -- SQL BUSINESS QUESTIONS AND ANALYSIS
 -- =====================================================
 
--- SECTION 1: OVERALL SALES PERFORMANCE
-
 -- Question 1:
 -- What is the total number of sales opportunities?
 SELECT
