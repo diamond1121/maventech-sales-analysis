@@ -180,8 +180,23 @@ SELECT sales_agent,
 SUM(CASE WHEN deal_stage = 'Engaging' THEN 1 ELSE 0 END) AS Engaging,
 SUM(CASE WHEN deal_stage = 'Prospecting' THEN 1 ELSE 0 END) AS Prospecting,
 count(deal_stage) as Deal_in_progress
-FROM sales_pipeline_check
+	FROM sales_pipeline_check
 where deal_stage in('Engaging', 'Prospecting')
 GROUP BY sales_agent
 order by Deal_in_progress desc;
+-- Business Question:
+-- How many sales agents are actively prospecting for new opportunities, 
+-- and how many have no prospecting opportunities?
+	SELECT
+    COUNT(*) AS total_agents,
+    SUM(CASE WHEN prospecting_deals > 0 THEN 1 ELSE 0 END) AS agents_prospecting,
+    SUM(CASE WHEN prospecting_deals = 0 THEN 1 ELSE 0 END) AS agents_not_prospecting
+FROM (
+    SELECT
+        sales_agent,
+        SUM(CASE WHEN deal_stage = 'Prospecting' THEN 1 ELSE 0 END) AS prospecting_deals
+    FROM sales_pipeline_check
+    GROUP BY sales_agent
+) AS agent_summary;
+
 
