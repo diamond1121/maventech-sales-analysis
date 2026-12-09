@@ -184,7 +184,7 @@ count(deal_stage) as Deal_in_progress
 where deal_stage in('Engaging', 'Prospecting')
 GROUP BY sales_agent
 order by Deal_in_progress desc;
--- Business Question:
+-- Question 21:
 -- How many sales agents are actively prospecting for new opportunities, 
 -- and how many have no prospecting opportunities?
 	SELECT
