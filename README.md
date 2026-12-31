@@ -11,8 +11,8 @@ The interactive Power BI dashboard provides an overview of MavenTech's sales per
 - PowerBi
   
 ## Project Files
-- **SQL Analysis: https://github.com/diamond1121/maventech-sales-analysis/blob/main/maventech%20analysis%20with%20business%20questions.sql
-- **Business Analysis Report: https://github.com/diamond1121/maventech-sales-analysis/blob/main/maventech%20business%20analysis.pdf
+- SQL Analysis: https://github.com/diamond1121/maventech-sales-analysis/blob/main/maventech%20analysis%20with%20business%20questions.sql
+- Business Analysis Report: https://github.com/diamond1121/maventech-sales-analysis/blob/main/maventech%20business%20analysis.pdf
 - **Power BI Dashboard:** [Download Dashboard (.pbix)](MavenTech_sales_dashboard.pbix)
 
 ## Project Objectives
