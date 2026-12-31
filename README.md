@@ -2,10 +2,13 @@
 
 ## Project Overview
 This project uses SQL to analyse MavenTech's sales pipeline, evaluate sales performance, identify business trends, and provide data-driven recommendations to support management decisions.
+The interactive Power BI dashboard provides an overview of MavenTech's sales performance, covering opportunity stages, product revenue, customer sectors, regional performance and sales agent results.
 
+![MavenTech Sales Performance Dashboard](maventech-dashboard.png)
 ## Tools Used
 - MySQL
 - SQL
+- PowerBi
 
 ## Project Objectives
 - Evaluate sales performance across different sales agents.
