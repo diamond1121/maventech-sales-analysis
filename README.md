@@ -3,16 +3,16 @@
 ## Project Overview
 This project uses SQL to analyse MavenTech's sales pipeline, evaluate sales performance, identify business trends, and provide data-driven recommendations to support management decisions.
 The interactive Power BI dashboard provides an overview of MavenTech's sales performance, covering opportunity stages, product revenue, customer sectors, regional performance and sales agent results.
-[MavenTech Sales Performance Dashboard](maventech-dashboard.png)
+![MavenTech Sales Performance Dashboard](maventech-dashboard.png)
 
 ## Tools Used
 - MySQL
 - SQL
-- PowerBi
+- Power Bi
   
 ## Project Files
-- SQL Analysis: https://github.com/diamond1121/maventech-sales-analysis/blob/main/maventech%20analysis%20with%20business%20questions.sql
-- Business Analysis Report: https://github.com/diamond1121/maventech-sales-analysis/blob/main/maventech%20business%20analysis.pdf
+- **SQL Analysis:** [View SQL Queries](maventech%20analysis%20with%20business%20questions.sql)
+- **Business Analysis Report:** [View Business Analysis Report](maventech%20business%20analysis.pdf)
 - **Power BI Dashboard:** [Download Dashboard (.pbix)](MavenTech_sales_dashboard.pbix)
 
 ## Project Objectives
